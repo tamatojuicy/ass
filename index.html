@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>純前端 Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Todo App</h1>
+      <p>請輸入名稱與說明，點擊 todo 項目可展開說明。</p>
+    </header>
+
+    <section class="new-todo-panel">
+      <label>
+        New todo
+        <input id="todo-title" type="text" placeholder="輸入新的 todo 名稱" />
+      </label>
+      <label>
+        Description
+        <textarea id="todo-description" rows="4" placeholder="輸入這個 todo 的說明"></textarea>
+      </label>
+      <button id="add-button">加入 Todo</button>
+    </section>
+
+    <section class="todo-list-panel">
+      <h2>Todo Items</h2>
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+
+    <section class="description-panel">
+      <h2>Todo Description</h2>
+      <div id="description-output" class="description-output empty">尚未選擇 todo。</div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
